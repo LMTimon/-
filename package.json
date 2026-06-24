@@ -1,0 +1,32 @@
+{
+  "name": "idiom-history-map",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader runner --host 0.0.0.0",
+    "build": "vue-tsc -b && vite --configLoader runner build",
+    "preview": "vite --configLoader runner preview --host 0.0.0.0",
+    "test": "vitest --configLoader runner run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "three": "0.178.0",
+    "topojson-client": "3.1.0",
+    "vue": "3.5.17",
+    "world-atlas": "2.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.32",
+    "@types/three": "0.178.1",
+    "@types/topojson-client": "3.1.5",
+    "@vitejs/plugin-vue": "6.0.0",
+    "@vue/test-utils": "2.4.6",
+    "chinese-idiom-chengyu": "1.1.0",
+    "jsdom": "26.1.0",
+    "typescript": "5.8.3",
+    "vite": "7.0.0",
+    "vitest": "3.2.4",
+    "vue-tsc": "2.2.10"
+  }
+}
